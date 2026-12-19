@@ -1890,6 +1890,11 @@
         },
         {
           "type": "bookmark",
+          "name": "Topics",
+          "url": "javascript:top.open(\"/topic_list.do\");"
+        },
+        {
+          "type": "bookmark",
           "name": "Open any Portal",
           "url": "javascript:top.open(prompt('What portal URL do you want to open?%27)||%27sp%27);"
         },
